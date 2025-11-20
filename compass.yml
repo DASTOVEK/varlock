@@ -1,0 +1,16 @@
+name: varlock
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/d752490c-a80b-415e-a7db-a5fc69f7de10
+description: .env files built for sharing powered by @env-spec decorator comments
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/DASTOVEK/varlock
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
