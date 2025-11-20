@@ -27,7 +27,7 @@
     "@astrojs/vercel": "^9.0.0",
     "@astrojs/vue": "^5.1.2",
     "@varlock/astro-integration": "workspace:*",
-    "astro": "^5.15.3",
+    "astro": "^5.15.9",
     "typescript": "catalog:",
     "varlock": "workspace:*",
     "vue": "^3.5.22",
