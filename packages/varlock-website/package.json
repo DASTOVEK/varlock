@@ -29,7 +29,7 @@
   "devDependencies": {
     "@varlock/astro-integration": "workspace:*",
     "varlock": "workspace:*",
-    "wrangler": "^4.45.3"
+    "wrangler": "^4.59.1"
   },
   "engines": {
     "node": ">=22",
