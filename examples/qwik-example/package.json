@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@builder.io/qwik": "^1.15.0",
-    "@builder.io/qwik-city": "^1.15.0",
+    "@builder.io/qwik-city": "^1.19.0",
     "@eslint/js": "latest",
     "@types/node": "24.1.0",
     "@varlock/vite-integration": "workspace:*",
